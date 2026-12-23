@@ -427,22 +427,7 @@ function renderReviews() {
   reviewsGrid.innerHTML = slice
     .map(
       (rev) => `
-      <article class="review-card">
-        <div>
-          <div class="review-top">
-            <div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <span class="verified-badge">Verified Stay</span>
-          </div>
-          <p class="review-quote">“${escapeHTML(rev.quote)}”</p>
-        </div>
-        <div class="reviewer-footer">
-          <div class="reviewer-avatar">${escapeHTML(rev.initials)}</div>
-          <div class="reviewer-info">
-            <strong>${escapeHTML(rev.name)}</strong>
-            <span>${escapeHTML(rev.location)} &bull; ${escapeHTML(rev.room)} (${escapeHTML(rev.date)})</span>
-          </div>
-        </div>
-      </article>
+      
     `
     )
     .join('');
